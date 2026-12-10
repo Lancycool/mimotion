@@ -2,7 +2,7 @@ name: Updating Steps
 
 on:
   schedule:
-    - cron: '24 2,5,8 * * *'
+    - cron: '3 2,5,8 * * *'
   workflow_dispatch:
 
 jobs:
